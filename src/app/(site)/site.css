@@ -234,6 +234,10 @@ button {
 }
 
 @media (max-width: 1024px) {
+  /* The original site hides the hero slider on tablets and phones */
+  .hero {
+    display: none;
+  }
   .site-nav {
     display: none;
   }
@@ -413,9 +417,8 @@ button {
 }
 .hero-slider {
   position: relative;
+  /* Full width between the side links, like the original; height follows the image ratio */
   aspect-ratio: 1295 / 583;
-  max-width: 1295px;
-  margin: 0 auto;
   overflow: hidden;
 }
 .hero-slider__slide {
