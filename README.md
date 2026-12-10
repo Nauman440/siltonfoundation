@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Until a Sanity project is connected, the site shows the content scraped from the WordPress site (`seed/content.json`, with images in `public/seed/`). This lets you run and review the site straight away.
+Open http://localhost:3000 for the site and http://localhost:3000/studio for Sanity Studio. The site is already connected to the Sanity project `5b3agb5c` (the default in `src/sanity/env.ts`), so it works even without a `.env.local` file. You only need `.env.local` for the contact form token (see below).
 
 ## Connect Sanity (one-time)
 
