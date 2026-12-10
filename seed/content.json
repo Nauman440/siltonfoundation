@@ -1,0 +1,2124 @@
+[
+ {
+  "_id": "siteSettings",
+  "_type": "siteSettings",
+  "title": "The Silton Foundation",
+  "description": "TSF is a 501c3 domestic non-profit foundation run by dancers, for dancers.",
+  "logo": {
+   "_type": "image",
+   "_localPath": "/seed/download_-_2025-04-24T090826.267-removebg-preview-e1745464318891.png",
+   "alt": "The Silton Foundation"
+  },
+  "mobileLogo": {
+   "_type": "image",
+   "_localPath": "/seed/download-2025-04-21T085623.097-e1745463031491.png",
+   "alt": "The Silton Foundation"
+  },
+  "favicon": {
+   "_type": "image",
+   "_localPath": "/seed/cropped-download_-_2025-04-24T090826.267-removebg-preview-1-192x192.png"
+  },
+  "navigation": [
+   {
+    "_type": "navItem",
+    "_key": "c4ca4238a0b9",
+    "label": "About",
+    "href": "/"
+   },
+   {
+    "_type": "navItem",
+    "_key": "c81e728d9d4c",
+    "label": "Apply",
+    "href": "/apply"
+   },
+   {
+    "_type": "navItem",
+    "_key": "eccbc87e4b5c",
+    "label": "Recipients",
+    "href": "/recipients"
+   },
+   {
+    "_type": "navItem",
+    "_key": "a87ff679a2f3",
+    "label": "Success Stories",
+    "href": "/success-stories"
+   },
+   {
+    "_type": "navItem",
+    "_key": "e4da3b7fbbce",
+    "label": "Free Instruction",
+    "href": "/free-instruction"
+   },
+   {
+    "_type": "navItem",
+    "_key": "1679091c5a88",
+    "label": "Donations",
+    "href": "/donations"
+   },
+   {
+    "_type": "navItem",
+    "_key": "8f14e45fceea",
+    "label": "Contact",
+    "href": "/contact"
+   }
+  ],
+  "phone": "+1 (503) 407-1037",
+  "email": "thesiltonfoundation@gmail.com",
+  "donateUrl": "https://ko-fi.com/thesiltonfoundation",
+  "donateLabel": "Click here to make a donation",
+  "applicationFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeZ0F96pj85_9ABIqIGg_2sW76Nyy2xvBFuDHlS1TCZtZMdJw/viewform",
+  "sidebarSocials": [
+   {
+    "_type": "socialLink",
+    "_key": "c9f0f895fb98",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/TheSiltonFoundation"
+   },
+   {
+    "_type": "socialLink",
+    "_key": "45c48cce2e2d",
+    "platform": "youtube",
+    "url": "http://youtube.com/dougsilton"
+   }
+  ]
+ },
+ {
+  "_id": "boardMember-1",
+  "_type": "boardMember",
+  "order": 1,
+  "name": "Doug Silton",
+  "role": "President",
+  "photo": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_DOUG-e1745806278786.jpg",
+   "alt": "Doug Silton"
+  },
+  "bioImage": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_DOUG-e1745806519645.png"
+  },
+  "bio": [
+   {
+    "_type": "block",
+    "_key": "2838023a778d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Doug Silton is a passionate and dedicated dancer whose journey in the world of dance began at a young age. With a natural rhythm and an infectious energy, he has explored various dance styles over the years, including hip-hop, contemporary, salsa, and street dance. His commitment to his craft has taken him from local stages to national competitions, where he’s been celebrated for his expressive performances and technical skill.",
+      "marks": [],
+      "_type": "span",
+      "_key": "9a1158154dfa"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "_type": "socialLink",
+    "_key": "d82c8d1619ad",
+    "platform": "facebook",
+    "url": "http://facebook.com/dougsilton"
+   },
+   {
+    "_type": "socialLink",
+    "_key": "a684eceee76f",
+    "platform": "instagram",
+    "url": "http://instagram.com/dougsilton"
+   },
+   {
+    "_type": "socialLink",
+    "_key": "b53b3a3d6ab9",
+    "platform": "youtube",
+    "url": "http://youtube.com/dougsilton"
+   }
+  ]
+ },
+ {
+  "_id": "boardMember-2",
+  "_type": "boardMember",
+  "order": 2,
+  "name": "Christina Chambers",
+  "role": "Vice President",
+  "photo": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_Christina.jpg",
+   "alt": "Christina Chambers"
+  },
+  "bioImage": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_Christina.jpg"
+  },
+  "bio": [
+   {
+    "_type": "block",
+    "_key": "9f61408e3afb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Christina Chambers was born in Indiana, but spent her formative years in Iwakuni, Japan, on a Marine Corps base, from age five through high school graduation. She started her dance journey in 2003, focusing on Latin styles, and subsequently discovered a year later Bushwackers, her local country bar, where she enthusiastically learned two-step, hustle, line dancing, nightclub two-step, and West Coast swing. Her passion for dance led to a rigorous schedule, with dancing sessions three to five nights per week. Shortly after embarking on her dance journey, she met Nicki Silton, and they instantly formed a strong bond, becoming close friends who shared interests in outdoor activities, dancing, and travel. Christina continues to dance at Bushwhackers and enjoys exploring Oregon’s great outdoors in her leisure time.",
+      "marks": [],
+      "_type": "span",
+      "_key": "72b32a1f754b"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "_type": "socialLink",
+    "_key": "66f041e16a60",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/christina.chambers2"
+   }
+  ]
+ },
+ {
+  "_id": "boardMember-3",
+  "_type": "boardMember",
+  "order": 3,
+  "name": "Robin Robinson",
+  "role": "Secretary",
+  "photo": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_Robin-1.jpg",
+   "alt": "Robin Robinson"
+  },
+  "bioImage": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_Robin-1.jpg"
+  },
+  "bio": [
+   {
+    "_type": "block",
+    "_key": "093f65e080a2",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Robin Robinson has been an integral part of the partner dance community for over 30 years, inspiring countless students and dancers through his passion and instruction. Well known in the Country Dance scene, Robin is also respected for his expertise in the Hustle and his long-standing involvement with the Portland, Oregon West Coast community.",
+      "marks": [],
+      "_type": "span",
+      "_key": "072b030ba126"
+     },
+     {
+      "text": "\n",
+      "marks": [],
+      "_type": "span",
+      "_key": "7f39f8317fbd"
+     },
+     {
+      "text": "Robin began his teaching career in High School as a teacher and a coach from 1979 to 1989. He then served as a College Professor from 1989 until his retirement in 2018. His journey into Dance began in 1990 with a love for Two Step, which soon expanded to include Triple Two step and Night Club two step. By 1991, Robin was asked to add Dance to his college curriculum, teaching 3-4 classes per term in Swing, Country, Line Dance and Latin styles- a role he held for nearly three decades. His dance repertoire continued to grow with the addition of West Coast Swing in 1993, the Hustle in 1994, and Salsa in 1996. Robin competed successfully as an advanced dancer and Judge in West Coast Swing and Two Step until 2002.",
+      "marks": [],
+      "_type": "span",
+      "_key": "44f683a84163"
+     },
+     {
+      "text": "\n",
+      "marks": [],
+      "_type": "span",
+      "_key": "03afdbd66e79"
+     },
+     {
+      "text": "Today, Robin remains active in the Dance world as both an Instructor and D.J. at dance conventions, weekly at Let’s Dance Portland, and regularly at Bushwhackers country dance hall. Of course, he also feels very blessed to be a part of touching lives through the involvement with the Silton Foundation.",
+      "marks": [],
+      "_type": "span",
+      "_key": "ea5d2f1c4608"
+     },
+     {
+      "text": "\n",
+      "marks": [],
+      "_type": "span",
+      "_key": "fc490ca45c00"
+     },
+     {
+      "text": "Beyond Dance, Robin is a proud family man with two adult children and five grandchildren who bring great joy and meaning to his life.",
+      "marks": [],
+      "_type": "span",
+      "_key": "3295c76acbf4"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "_type": "socialLink",
+    "_key": "735b90b45681",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/Paisley11"
+   },
+   {
+    "_type": "socialLink",
+    "_key": "a3f390d88e4c",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/c/DanceManRobin"
+   }
+  ]
+ },
+ {
+  "_id": "boardMember-4",
+  "_type": "boardMember",
+  "order": 4,
+  "name": "Ann Wood",
+  "role": "Treasurer",
+  "photo": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_ANN.jpg",
+   "alt": "Ann Wood"
+  },
+  "bioImage": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_ANN.jpg"
+  },
+  "bio": [
+   {
+    "_type": "block",
+    "_key": "14bfa6bb1487",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Ann Wood was born and raised in Portland OR, starting her dance career in junior high and high school dance teams. In college she danced for Breakdown, a non profit hip hop dance company and took as many dance classes as she could, in every available style offered. She met her now husband Alex on the dance floor of a cruise ship in Alaska. He introduced her to the Country Dance world, teaching her country two step, line dance, pattern dances, and finally West Coast Swing. Together they travel, compete, and teach in country and West Coast Swing conventions, competing in the All Star division. She regularly teaches line dance in the Portland area at Bushwhackers and the Ponderosa lounge. When she isn’t dancing you can find her spending time with Alex and their two kids or working at the hospital as a Physician Associate.",
+      "marks": [],
+      "_type": "span",
+      "_key": "7cbbc409ec99"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "_type": "socialLink",
+    "_key": "e2c420d928d4",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/annphillips17"
+   }
+  ]
+ },
+ {
+  "_id": "boardMember-5",
+  "_type": "boardMember",
+  "order": 5,
+  "name": "Alex Wood",
+  "role": "Board Member",
+  "photo": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_AlexWood.jpg",
+   "alt": "Alex Wood"
+  },
+  "bioImage": {
+   "_type": "image",
+   "_localPath": "/seed/PerfectTeam_201x240_AlexWood.jpg"
+  },
+  "bio": [
+   {
+    "_type": "block",
+    "_key": "32bb90e8976a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Alex grew up in Vancouver, WA exploring the outdoors with his 3 brothers. He started dancing in high school at an underage country dance club in Portland. This included line dance, Country 2 step and various other country partner dances. He started West Coast Swing a few years later. After meeting his wife Ann, they got more involved in WCS – both traveling and competing throughout the USA. Ann and Alex have two children and live in Vancouver. He is a firefighter with the city of Portland and enjoys spending time with his family and in the outdoors. Outside of teaching locally Ann and Alex continue to travel the Pacific NorthWest teaching, judging and competing.",
+      "marks": [],
+      "_type": "span",
+      "_key": "d2ddea18f006"
+     }
+    ]
+   }
+  ],
+  "socials": [
+   {
+    "_type": "socialLink",
+    "_key": "ad61ab143223",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/annphillips17"
+   }
+  ]
+ },
+ {
+  "_id": "homePage",
+  "_type": "homePage",
+  "heroSlides": [
+   {
+    "_type": "image",
+    "_key": "d3d9446802a4",
+    "_localPath": "/seed/Hero2_1740x781.jpg",
+    "alt": "The Silton Foundation slide 2"
+   },
+   {
+    "_type": "image",
+    "_key": "6512bd43d9ca",
+    "_localPath": "/seed/Hero3_1740x781.jpg",
+    "alt": "The Silton Foundation slide 3"
+   },
+   {
+    "_type": "image",
+    "_key": "c20ad4d76fe9",
+    "_localPath": "/seed/Hero1_1740x781.jpg",
+    "alt": "The Silton Foundation slide 1"
+   }
+  ],
+  "sideButtons": [
+   {
+    "_type": "navItem",
+    "_key": "d09bf41544a3",
+    "label": "Recipients",
+    "href": "/recipients"
+   },
+   {
+    "_type": "navItem",
+    "_key": "fbd7939d6749",
+    "label": "Donations",
+    "href": "/donations"
+   }
+  ],
+  "aboutHeading": {
+   "_type": "splitHeading",
+   "dark": "What is The Silton",
+   "accent": "Foundation?"
+  },
+  "aboutBody": [
+   {
+    "_type": "block",
+    "_key": "28dd2c7955ce",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "TSF is a 501c3 domestic non-profit foundation run by dancers, for dancers. Our goal is to provide funds for dance education, travel, event tickets, and more to dancers who have amazing potential but do not have the financial ability to achieve their potential.",
+      "marks": [],
+      "_type": "span",
+      "_key": "35f4a8d465e6"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "d1fe173d08e9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Have you always wanted to get private coaching, travel to more events, and become the dancer you know you could be if you had the financial means? Then these grants are for you.",
+      "marks": [],
+      "_type": "span",
+      "_key": "f033ab37c302"
+     }
+    ]
+   }
+  ],
+  "aboutImage": {
+   "_type": "image",
+   "_localPath": "/seed/2ndSectionImage_Final.png",
+   "alt": "Collage of Silton Foundation dancers"
+  },
+  "whatWeDoHeading": {
+   "_type": "splitHeading",
+   "dark": "What We",
+   "accent": "Do"
+  },
+  "features": [
+   {
+    "_type": "feature",
+    "_key": "c51ce410c124",
+    "icon": "khanda",
+    "title": "Dance Scholarships",
+    "text": "Dance Scholarships for education, private coaching, and event travel"
+   },
+   {
+    "_type": "feature",
+    "_key": "aab3238922bc",
+    "icon": "american-sign-language-interpreting",
+    "title": "National Support",
+    "text": "National Support for dancers from diverse backgrounds"
+   },
+   {
+    "_type": "feature",
+    "_key": "9bf31c7ff062",
+    "icon": "file-video",
+    "title": "Free Video Resources",
+    "text": "Free Video Resources to educate, inspire, and uplift"
+   },
+   {
+    "_type": "feature",
+    "_key": "c74d97b01eae",
+    "icon": "expand-arrows-alt",
+    "title": "Mentorship and Community",
+    "text": "Mentorship and Community Building to foster long-term growth"
+   },
+   {
+    "_type": "feature",
+    "_key": "70efdf2ec9b0",
+    "icon": "layer-group",
+    "title": "Scholarship Programs",
+    "text": "We provide financial aid to dancers for training, classes, workshops, and events."
+   },
+   {
+    "_type": "feature",
+    "_key": "6f4922f45568",
+    "icon": "magic",
+    "title": "Mentorship Opportunities",
+    "text": "Connecting scholarship recipients with experienced mentors to guide their dance."
+   }
+  ],
+  "originHeading": "Origin Story",
+  "originBody": [
+   {
+    "_type": "block",
+    "_key": "43ec517d68b6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "The Silton Foundation was created by Doug Silton, originally from Southern California and Nicki Silton, from Oregon, back in 2014 to promote the education and advancement of West Coast Swing Dancers. Nicki knew first hand how difficult it was to take lessons and attend dance events to pursue her passion on a limited income.",
+      "marks": [],
+      "_type": "span",
+      "_key": "9778d5d219c5"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "fe9fc289c3ff",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Two great minds and hearts came together to create this foundation which started out small and has now grown to gifting between $10,000 and $20,000 annually in cash towards education and related expenses, as well as over 25 event tickets, thanks to our generous donors.",
+      "marks": [],
+      "_type": "span",
+      "_key": "68d30a959472"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "3ef815416f77",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Today the foundation is run by a group of 5 board members, as a way to give back to the dance community by encouraging dancers to further their ambition and love for WCS. As Doug loves to say, “We are changing lives.”",
+      "marks": [],
+      "_type": "span",
+      "_key": "93db85ed909c"
+     }
+    ]
+   }
+  ],
+  "originImage": {
+   "_type": "image",
+   "_localPath": "/seed/About-Us-photo.jpg",
+   "alt": "Doug Silton with friends"
+  },
+  "missionImage": {
+   "_type": "image",
+   "_localPath": "/seed/OurMission.jpg",
+   "alt": "Dancers"
+  },
+  "missionHeading": "Our Mission",
+  "missionBody": [
+   {
+    "_type": "block",
+    "_key": "c7e1249ffc03",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "At The Silton Foundation, our mission is to empower dancers by providing them with the financial support and resources they need to grow in their art. We believe that talent should never be limited by financial barriers. Whether it’s travel costs, training fees, or coaching expenses — we’re here to help dancers chase their dreams.",
+      "marks": [],
+      "_type": "span",
+      "_key": "2a38a4a9316c"
+     }
+    ]
+   }
+  ],
+  "visionHeading": "Our Vision",
+  "visionBody": [
+   {
+    "_type": "block",
+    "_key": "7647966b7343",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "At The Silton Foundation, we envision a world where every passionate dancer — regardless of financial limitations — has the opportunity to grow, perform, and shine.",
+      "marks": [],
+      "_type": "span",
+      "_key": "8613985ec49e"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "54229abfcfa5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "“When dancers are given the chance to thrive, they don’t just change their own lives — they inspire others, uplift communities, and transform the world through movement.”",
+      "marks": [],
+      "_type": "span",
+      "_key": "92cc227532d1"
+     }
+    ]
+   }
+  ],
+  "visionImage": {
+   "_type": "image",
+   "_localPath": "/seed/OurVision.jpg",
+   "alt": "Dancers"
+  },
+  "conventionsHeading": "Annually we generously receive weekend passes to the following conventions:",
+  "conventions": [
+   {
+    "_type": "convention",
+    "_key": "1f0e3dad9990",
+    "name": "Austin Rocks",
+    "url": "https://www.atxrox.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "98f137082101",
+    "name": "Bend Connection",
+    "url": "https://thebendconnection.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "3c59dc048e88",
+    "name": "Boston Tea Party",
+    "url": "https://teapartyswings.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "b6d767d2f8ed",
+    "name": "Capital Swing",
+    "url": "https://www.capitalswingconvention.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "37693cfc7480",
+    "name": "Charlotte Westie Fest",
+    "url": "http://charlottewestiefest.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "1ff1de774005",
+    "name": "City of Angels",
+    "url": "https://cityofangelswcs.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "8e296a067a37",
+    "name": "Colorado Country Classic",
+    "url": "https://coloradocountryclassic.net/"
+   },
+   {
+    "_type": "convention",
+    "_key": "4e732ced3463",
+    "name": "Countdown Swing Boston",
+    "url": "https://countdownswingboston.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "02e74f10e032",
+    "name": "DC Swing eXperience",
+    "url": "http://dcswingexperience.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "33e75ff09dd6",
+    "name": "Derby City Swing",
+    "url": "https://derbycityswing.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "6ea9ab1baa0e",
+    "name": "Easter Swing",
+    "url": "https://www.easterswing.org/"
+   },
+   {
+    "_type": "convention",
+    "_key": "34173cb38f07",
+    "name": "High Desert Dance Classic",
+    "url": "https://www.highdesertdanceclassic.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "c16a5320fa47",
+    "name": "Jack & Jill O’Rama",
+    "url": "https://jackandjillorama.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "6364d3f0f495",
+    "name": "JAX Westie Fest",
+    "url": "https://jaxwestiefest.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "182be0c5cdcd",
+    "name": "MAD Jam",
+    "url": "https://www.atlanticdancejam.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "e369853df766",
+    "name": "Meet Me in St. Louis",
+    "url": "https://www.mmisl.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "1c383cd30b7c",
+    "name": "Michigan Classic",
+    "url": "http://www.michiganclassicswing.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "19ca14e7ea63",
+    "name": "Monterey Swingfest",
+    "url": "https://montereyswing.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "a5bfc9e07964",
+    "name": "Phoenix July 4th",
+    "url": ""
+   },
+   {
+    "_type": "convention",
+    "_key": "a5771bce93e2",
+    "name": "Retaliation Swing",
+    "url": "https://retaliationswing.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "d67d8ab4f4c1",
+    "name": "SO Swing",
+    "url": "https://www.soswingdance.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "d645920e395f",
+    "name": "Summer Hummer",
+    "url": "https://summerhummerboston.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "3416a75f4cea",
+    "name": "Swingin’ Dance Party",
+    "url": "https://www.facebook.com/groups/swingindanceparty/"
+   },
+   {
+    "_type": "convention",
+    "_key": "a1d0c6e83f02",
+    "name": "Swing Fling",
+    "url": "https://swingcitychicago.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "17e62166fc85",
+    "name": "SwingleBell Rock",
+    "url": "https://swinglebellrock.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "f7177163c833",
+    "name": "Swingtacular",
+    "url": "http://dancegeekproductions.art/"
+   },
+   {
+    "_type": "convention",
+    "_key": "6c8349cc7260",
+    "name": "Swustlicious",
+    "url": "https://www.swustlicious.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "d9d4f495e875",
+    "name": "Tampa Bay Classic",
+    "url": "https://www.floridadanceevents.com/tampa-bay-classic"
+   },
+   {
+    "_type": "convention",
+    "_key": "67c6a1e7ce56",
+    "name": "The Texas Classic",
+    "url": "http://www.thetexasclassic.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "642e92efb794",
+    "name": "Trilogy Swing",
+    "url": "https://trilogywcs.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "f457c545a9de",
+    "name": "Westies on the Water",
+    "url": "https://westiesonthewater.com/"
+   },
+   {
+    "_type": "convention",
+    "_key": "c0c7c76d30bd",
+    "name": "Wild Wild Westie",
+    "url": "https://www.wildwildwestie.com/"
+   }
+  ],
+  "boardHeading": {
+   "_type": "splitHeading",
+   "dark": "Board Of",
+   "accent": "Directors"
+  },
+  "boardMembers": [
+   {
+    "_type": "reference",
+    "_ref": "boardMember-1",
+    "_key": "98dce83da57b"
+   },
+   {
+    "_type": "reference",
+    "_ref": "boardMember-2",
+    "_key": "f4b9ec30ad9f"
+   },
+   {
+    "_type": "reference",
+    "_ref": "boardMember-3",
+    "_key": "812b4ba287f5"
+   },
+   {
+    "_type": "reference",
+    "_ref": "boardMember-4",
+    "_key": "26657d5ff902"
+   },
+   {
+    "_type": "reference",
+    "_ref": "boardMember-5",
+    "_key": "e2ef524fbf3d"
+   }
+  ]
+ },
+ {
+  "_id": "applyPage",
+  "_type": "applyPage",
+  "title": "Application Form",
+  "notice": "Due to unforeseen circumstances, TSF scholarships will not be available for the 2026 season. TSF Applications will open from April 1, 2027 - July 30, 2027. Winners will be notified and published by September 1, 2027. Thank you for your patience and continued support.",
+  "ctaText": "Applications are open April 1, 2027 - July 31, 2027.",
+  "ctaUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeZ0F96pj85_9ABIqIGg_2sW76Nyy2xvBFuDHlS1TCZtZMdJw/viewform",
+  "image": {
+   "_type": "image",
+   "_localPath": "/seed/ApplyPageGraphicBW.png",
+   "alt": "Dancers at a workshop"
+  }
+ },
+ {
+  "_id": "contactPage",
+  "_type": "contactPage",
+  "title": "Contact us",
+  "phoneLabel": "+1 5034071037",
+  "emailLabel": "thesiltonfoundation@gmail.com",
+  "image": {
+   "_type": "image",
+   "_localPath": "/seed/TSF_ContactPagePhoto_BW.png",
+   "alt": "Dance class"
+  },
+  "formHeading": "Send us a message",
+  "submitLabel": "Send",
+  "successMessage": "Thank you! Your message has been sent."
+ },
+ {
+  "_id": "donationsPage",
+  "_type": "donationsPage",
+  "title": "DONATIONS",
+  "heading": "HOW TO DONATE",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "ac627ab1ccbd",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "ed3d2c21991e",
+      "href": "mailto:thesiltonfoundation@gmail.com"
+     }
+    ],
+    "children": [
+     {
+      "text": "The Silton Foundation was created by Doug and Nicki Silton in 2014 to promote the education and advancement of West Coast Swing Dancers. Nicki knew first hand how difficult it was to take lessons and attend dance events to pursue her passion on a limited income. Two great minds and hearts came together to create this foundation which started out small and has now grown to gifting over $20,000 in cash towards education and related expenses, as well as 30+ event tickets, thanks to our generous donors. We would love your help to continue the gifting that our Foundation strives to accomplish. We accept donations via PayPal or Stripe via the link below and we are a proud member of the Benevity Gifting, which allows certain companies to double the donations from their employees to our Foundation! If you’d like a receipt for tax exemption, after making your donation please e-mail ",
+      "marks": [],
+      "_type": "span",
+      "_key": "f899139df5e1"
+     },
+     {
+      "text": "TheSiltonFoundation@Gmail.com",
+      "marks": [
+       "ed3d2c21991e"
+      ],
+      "_type": "span",
+      "_key": "38b3eff8baf5"
+     },
+     {
+      "text": " asking for your receipt.",
+      "marks": [],
+      "_type": "span",
+      "_key": "ec8956637a99"
+     }
+    ]
+   }
+  ],
+  "image": {
+   "_type": "image",
+   "_localPath": "/seed/TSF_Donate-1.jpg",
+   "alt": "Dancers"
+  },
+  "ctaHighlight": "CLICK HERE",
+  "ctaText": "to make a tax deductible donation to The Silton Foundation.",
+  "thankYou": "THANK YOU!! We are over whelmed with gratitude by all your support.",
+  "donorsHeading": "Special thanks to our main donors:",
+  "donors": [
+   "Molly King",
+   "Dori Eden",
+   "Doug Silton",
+   "Phil Nicholson: In Memory of Diane Hughes"
+  ],
+  "eventNote": [
+   {
+    "_type": "block",
+    "_key": "c9e1074f5b3f",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "6974ce5ac660",
+      "href": "/contact/"
+     }
+    ],
+    "children": [
+     {
+      "text": "If you are an event and would like to donate weekend passes, ",
+      "marks": [],
+      "_type": "span",
+      "_key": "65b9eea6e1cc"
+     },
+     {
+      "text": "Contact Us",
+      "marks": [
+       "6974ce5ac660"
+      ],
+      "_type": "span",
+      "_key": "f0935e4cd592"
+     }
+    ]
+   }
+  ],
+  "eventsThanks": [
+   {
+    "_type": "block",
+    "_key": "a3c65c297427",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "a97da629b098",
+      "href": "/#event"
+     }
+    ],
+    "children": [
+     {
+      "text": "Special thanks to the ",
+      "marks": [],
+      "_type": "span",
+      "_key": "2723d092b638"
+     },
+     {
+      "text": "West Coast Swing Events",
+      "marks": [
+       "a97da629b098"
+      ],
+      "_type": "span",
+      "_key": "5f93f983524d"
+     },
+     {
+      "text": " that donate two tickets annually to The Silton Foundation top recipients!",
+      "marks": [],
+      "_type": "span",
+      "_key": "698d51a19d8a"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "freeInstructionPage",
+  "_type": "freeInstructionPage",
+  "heading": {
+   "_type": "splitHeading",
+   "dark": "INSTRUCTIONAL",
+   "accent": "VIDEOS"
+  },
+  "intro": "Learn West Coast Swing for free, with expert guidance from Doug Silton and friends.",
+  "videos": [
+   {
+    "_type": "video",
+    "_key": "7f6ffaa6bb0b",
+    "youtubeUrl": "https://youtu.be/JogDK1-k6Ww"
+   },
+   {
+    "_type": "video",
+    "_key": "73278a4a8696",
+    "youtubeUrl": "https://www.youtube.com/watch?v=I5zo19-4iss"
+   },
+   {
+    "_type": "video",
+    "_key": "5fd0b37cd7db",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Cda7b9GnWGY"
+   },
+   {
+    "_type": "video",
+    "_key": "2b44928ae11f",
+    "youtubeUrl": "https://youtu.be/4xudij7ok5o"
+   },
+   {
+    "_type": "video",
+    "_key": "c45147dee729",
+    "youtubeUrl": "https://youtu.be/cQrr4_56QNg"
+   },
+   {
+    "_type": "video",
+    "_key": "eb160de1de89",
+    "youtubeUrl": "https://youtu.be/4xudij7ok5o"
+   },
+   {
+    "_type": "video",
+    "_key": "5ef059938ba7",
+    "youtubeUrl": "https://youtu.be/PRUv3Dj3EpM"
+   },
+   {
+    "_type": "video",
+    "_key": "07e1cd7dca89",
+    "youtubeUrl": "https://youtu.be/2o6mBa3IDtY"
+   },
+   {
+    "_type": "video",
+    "_key": "da4fb5c6e93e",
+    "youtubeUrl": "https://youtu.be/9kBFjB65GvY"
+   },
+   {
+    "_type": "video",
+    "_key": "4c56ff4ce4aa",
+    "youtubeUrl": "https://youtu.be/U33Zm42WVWA"
+   },
+   {
+    "_type": "video",
+    "_key": "a0a080f42e6f",
+    "youtubeUrl": "https://youtu.be/cQrr4_56QNg"
+   },
+   {
+    "_type": "video",
+    "_key": "202cb962ac59",
+    "youtubeUrl": "https://youtu.be/F49XbgBg62E"
+   }
+  ],
+  "links": [
+   {
+    "_type": "block",
+    "_key": "3def184ad8f4",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "c8ffe9a587b1",
+      "href": "https://dougsilton.com/"
+     }
+    ],
+    "children": [
+     {
+      "text": "Access Doug Silton’s instructional dance videos for free here",
+      "marks": [
+       "c8ffe9a587b1"
+      ],
+      "_type": "span",
+      "_key": "069059b7ef84"
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "76dc611d6eba",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "ec5decca5ed3",
+      "href": "https://dougsilton.com/"
+     }
+    ],
+    "children": [
+     {
+      "text": "Learn from The Silton Intensive 15+ hour course for free here",
+      "marks": [
+       "ec5decca5ed3"
+      ],
+      "_type": "span",
+      "_key": "d1f491a404d6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2025",
+  "_type": "recipientYear",
+  "year": 2025,
+  "title": "2025 Recipients",
+  "showInYearNav": false,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "9b8619251a19",
+    "heading": "",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "1afa34a7f984",
+      "name": "1st Place – Trenton Jackson",
+      "details": "– nomadic dancer – awarded $3,000 towards dance education + Event Tickets"
+     },
+     {
+      "_type": "recipient",
+      "_key": "65ded5353c5e",
+      "name": "2nd Place – Shayla Bouise",
+      "details": "– from Phoenix, AZ – awarded $1,500 towards dance education + Event Tickets"
+     },
+     {
+      "_type": "recipient",
+      "_key": "9fc3d7152ba9",
+      "name": "3rd Place – Trinity Madden",
+      "details": "– from Wichita, KS – awarded $1,200 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "02522a2b2726",
+      "name": "4th Place – Andrea Gomez",
+      "details": "– from Miami, FL – awarded $800 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "7f1de29e6da1",
+      "name": "5th Place – Carlos Servan-Alvarez",
+      "details": "– from Minneapolis, MN – awarded $500 for dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "42a0e188f503",
+      "name": "6th Place – Piper Karen",
+      "details": "– from Utah – awarded $200 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "3988c7f88ebc",
+      "name": "7th Place – Melissa Toll",
+      "details": "– from Grants Pass, OR – awarded $200 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "013d407166ec",
+      "name": "8th Place – Janet Nordlund",
+      "details": "– from Portland, Oregon – awarded $200 for dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "e00da03b685a",
+      "name": "9th Place – Julianna Moore",
+      "details": "– from Portland, Oregon – awarded $200 for dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "1385974ed590",
+      "name": "10th Place – Emerald Burcham",
+      "details": "– from Las Vegas, NV – awarded $200 for dance education and *Event Tickets."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2024",
+  "_type": "recipientYear",
+  "year": 2024,
+  "title": "2024 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "0f28b5d49b30",
+    "heading": "",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "a8baa56554f9",
+      "name": "1st Place – Jaden Pfeiffer",
+      "details": "– Tempe, Arizona – awarded $3,000 towards dance education + Event Tickets"
+     },
+     {
+      "_type": "recipient",
+      "_key": "903ce9225fca",
+      "name": "2nd Place – Dario Haxhia",
+      "details": "– from New York – $2,000 towards dance education + Event Tickets"
+     },
+     {
+      "_type": "recipient",
+      "_key": "0a09c8844ba8",
+      "name": "3rd Place – Isaah Tingus",
+      "details": "– from Kansas City, Missouri – awarded $1,500 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "2b24d495052a",
+      "name": "4th Place – Trey Cobb",
+      "details": "– from Utah – awarded $1,000 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "a5e00132373a",
+      "name": "5th Place – Annalie Bamberg",
+      "details": "– from Oregon – awarded $650 for dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "8d5e957f2978",
+      "name": "6th Place – Julia Boucher",
+      "details": "– from Arlington, Massachusetts – awarded $500 towards dance education and *Event Tickets."
+     },
+     {
+      "_type": "recipient",
+      "_key": "47d1e990583c",
+      "name": "7th Place – Corinne Schwartz",
+      "details": "– from Tempe, Arizona – awarded $300 towards dance education"
+     },
+     {
+      "_type": "recipient",
+      "_key": "f2217062e9a3",
+      "name": "8th Place – Joseph Conroy",
+      "details": "– from Temecula, California – awarded $300 for dance education."
+     },
+     {
+      "_type": "recipient",
+      "_key": "7ef605fc8dba",
+      "name": "9th Place – Ellis Permann",
+      "details": "– from Washington DC – awarded $300 for dance education."
+     },
+     {
+      "_type": "recipient",
+      "_key": "a8f15eda80c5",
+      "name": "10th Place – Sheri Lorrain",
+      "details": "– from Mesa, Arizona – she is awarded two private lessons with her coach, Jaden Pfeiffer."
+     },
+     {
+      "_type": "recipient",
+      "_key": "37a749d808e4",
+      "name": "11th Place – Kathryn Noel",
+      "details": "– from Redding, CA – she is awarded 2 Private Lessons with Amber O’Connell (previous TSF recipient)"
+     },
+     {
+      "_type": "recipient",
+      "_key": "b3e3e393c77e",
+      "name": "12th Place – Albana Haxhia",
+      "details": "– from New York – she is awarded 2 Weekend Convention Passes (non donated) to be paid for by The Silton Foundation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2023",
+  "_type": "recipientYear",
+  "year": 2023,
+  "title": "2023 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "1d7f7abc18fc",
+    "heading": "West Coast Grant Winners:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "2a79ea27c279",
+      "name": "Amber O’Connell",
+      "details": "– from Sacramento, California – $3,000 towards dance education plus event tickets"
+     },
+     {
+      "_type": "recipient",
+      "_key": "1c9ac0159c94",
+      "name": "Aaron Panganiban",
+      "details": "– from Portland, Oregon – $3,000 towards dance education plus event tickets"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "6c4b761a28b7",
+    "heading": "National Grant Winners:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "06409663226a",
+      "name": "MacKenzie Keister",
+      "details": "– from Los Angeles, CA – $2,000 towards dance education plus event tickets"
+     },
+     {
+      "_type": "recipient",
+      "_key": "140f6969d521",
+      "name": "Isabella Armour",
+      "details": "– from Minnesota – $2,000 towards dance education plus event tickets"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "b73ce398c39f",
+    "heading": "Runners Up",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "bd4c9ab730f5",
+      "name": "Joshu Creel",
+      "details": "– from Austin, Texas – $1,500 towards dance education"
+     },
+     {
+      "_type": "recipient",
+      "_key": "82aa4b0af34c",
+      "name": "Nick Hoffman.",
+      "details": "– from Denver, Colorado – $1,200 for local workshops and private lesson coaching"
+     },
+     {
+      "_type": "recipient",
+      "_key": "0777d5c17d40",
+      "name": "Jenifer Manzo",
+      "details": "– from Phoenix, Arizona – $1,200 for local workshops and private coaching"
+     },
+     {
+      "_type": "recipient",
+      "_key": "fa7cdfad1a5a",
+      "name": "Evan Schreiber",
+      "details": "– we would like to offer $700 to help in your endeavors."
+     },
+     {
+      "_type": "recipient",
+      "_key": "9766527f2b5d",
+      "name": "Cierra Boots",
+      "details": "– with $600 of funding for dance education and travel."
+     },
+     {
+      "_type": "recipient",
+      "_key": "7e7757b1e12a",
+      "name": "Anne Snell and Jamie Lach",
+      "details": "– are awarded $500 each for dance education or travel as well shipping Stephen White to Corvallis to teach a technique workshop to bring local dance education and resources to their community and to use as a fundraiser for their local community."
+     },
+     {
+      "_type": "recipient",
+      "_key": "5878a7ab84fb",
+      "name": "Amber Dillenkoffer",
+      "details": "– from Destrehan, Louisiana – $600 towards dance education"
+     },
+     {
+      "_type": "recipient",
+      "_key": "006f52e9102a",
+      "name": "Cameron Riddle",
+      "details": "– We would love to see you rise by offering your JT Swing Team dues up to $300."
+     },
+     {
+      "_type": "recipient",
+      "_key": "363663881777",
+      "name": "Cameron Riddle",
+      "details": "– from Sacramento, CA – $300 towards dance education"
+     },
+     {
+      "_type": "recipient",
+      "_key": "149e9677a598",
+      "name": "Emma Spedding",
+      "details": "– from Seattle, Washington – $200 towards dance education plus a pair of dance shoes from The Glass Slipper in Oregon."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2022",
+  "_type": "recipientYear",
+  "year": 2022,
+  "title": "2022 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "a4a042cf4fd6",
+    "heading": "West Coast Grant Winners:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "1ff8a7b5dc7a",
+      "name": "1st Place – Rosemary Whitson",
+      "details": "– Fountain Valley, CA"
+     },
+     {
+      "_type": "recipient",
+      "_key": "f7e6c85504ce",
+      "name": "2nd Place – Deanna Joy",
+      "details": "– Spokane, WA"
+     },
+     {
+      "_type": "recipient",
+      "_key": "bf8229696f7a",
+      "name": "3rd Place – Katie Jensen",
+      "details": "– Seattle / Portland"
+     },
+     {
+      "_type": "recipient",
+      "_key": "82161242827b",
+      "name": "4th Place – Linda Molder",
+      "details": "– Tigard, OR"
+     },
+     {
+      "_type": "recipient",
+      "_key": "38af86134b65",
+      "name": "5th Place – Sara Lee Conners",
+      "details": "– Bend, OR"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "96da2f590cd7",
+    "heading": "National Grant Winners:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "8f8551796779",
+      "name": "1st Place – Sarah-Jean Kolarik",
+      "details": "– SC"
+     },
+     {
+      "_type": "recipient",
+      "_key": "8f53295a7387",
+      "name": "2nd Place – Juan S. Aguirre",
+      "details": "– Scottsdale, AZ"
+     },
+     {
+      "_type": "recipient",
+      "_key": "045117b0e0a1",
+      "name": "3rd Place – Madison Morris",
+      "details": "– Austin, TX"
+     },
+     {
+      "_type": "recipient",
+      "_key": "fc2213097460",
+      "name": "4th Place/5th Place – Diego Rivera and Taylor Linahan",
+      "details": "– Frisco, TX"
+     },
+     {
+      "_type": "recipient",
+      "_key": "4c5bde74a8f1",
+      "name": "6th Place – Alex Robless",
+      "details": "– Austin, TX"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2019",
+  "_type": "recipientYear",
+  "year": 2019,
+  "title": "2019 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "cedebb6e872f",
+    "heading": "West Coast Grant Winners:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "6cdd60ea0045",
+      "name": "1st Place – Mahala Fedor",
+      "details": "– Spokane, WA"
+     },
+     {
+      "_type": "recipient",
+      "_key": "eecca5b6365d",
+      "name": "2nd Place – Marie-Pascale Cote",
+      "details": "– Seattle, WA"
+     },
+     {
+      "_type": "recipient",
+      "_key": "9872ed9fc22f",
+      "name": "3rd Place – Chantal Guzman",
+      "details": "– Salem, OR"
+     },
+     {
+      "_type": "recipient",
+      "_key": "31fefc0e570c",
+      "name": "4th Place – Steve Michael",
+      "details": "– Portland, OR"
+     },
+     {
+      "_type": "recipient",
+      "_key": "9dcb88e01376",
+      "name": "5th Place – Nic Manuel",
+      "details": "– Portland, OR"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "a2557a7b2e94",
+    "heading": "National Grant Winners:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "cfecdb276f63",
+      "name": "1st Place",
+      "details": "– Ben Phung"
+     },
+     {
+      "_type": "recipient",
+      "_key": "0aa1883c6411",
+      "name": "2nd Place",
+      "details": "– Frank Blakemore"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "58a2fc6ed39f",
+    "heading": "West Coast Honorable Mentions:",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "bd686fd640be",
+      "name": "Kate Garboden",
+      "details": "– Seattle, WA"
+     },
+     {
+      "_type": "recipient",
+      "_key": "a597e50502f5",
+      "name": "Melissa Smith",
+      "details": "– Bend, OR"
+     },
+     {
+      "_type": "recipient",
+      "_key": "0336dcbab05b",
+      "name": "Jann Peterson",
+      "details": "– Spokane, WA"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2018",
+  "_type": "recipientYear",
+  "year": 2018,
+  "title": "2018 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "084b6fbb1072",
+    "heading": "West Coast Grant",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "85d8ce590ad8",
+      "name": "1st Place",
+      "details": "– Brittany Schiro"
+     },
+     {
+      "_type": "recipient",
+      "_key": "0e65972dce68",
+      "name": "1st Place",
+      "details": "– Jason Abner"
+     },
+     {
+      "_type": "recipient",
+      "_key": "84d9ee44e457",
+      "name": "2nd Place",
+      "details": "– Lani Kim"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "3644a684f98e",
+    "heading": "National Grant",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "757b505cfd34",
+      "name": "1st Place",
+      "details": "– Claire Adams and Hunter Hubbs"
+     },
+     {
+      "_type": "recipient",
+      "_key": "854d6fae5ee4",
+      "name": "2nd Place",
+      "details": "– Adrianna Liggins and Ricky Barfield"
+     },
+     {
+      "_type": "recipient",
+      "_key": "e2c0be24560d",
+      "name": "3rd Place",
+      "details": "– Ariel Navarro and Jasper LaFortune"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2017",
+  "_type": "recipientYear",
+  "year": 2017,
+  "title": "2017 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "274ad4786c3a",
+    "heading": "West Coast Grant",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "eae27d77ca20",
+      "name": "David Carrington",
+      "details": "– from Seattle, WA – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "7eabe3a1649f",
+      "name": "Danae Cardenas",
+      "details": "– from Santa Barbara, CA – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "69adc1e107f7",
+      "name": "Ben Byler",
+      "details": "– from Redding, CA – West Coast Runner Up"
+     },
+     {
+      "_type": "recipient",
+      "_key": "091d584fced3",
+      "name": "Ekaterina Rar",
+      "details": "– from Lynwood, WA – West Coast Runner Up"
+     },
+     {
+      "_type": "recipient",
+      "_key": "b1d10e7bafa4",
+      "name": "Paul Gudeman",
+      "details": "– from Chico, CA – West Coast 2nd Runner Up"
+     },
+     {
+      "_type": "recipient",
+      "_key": "6f3ef77ac0e3",
+      "name": "Jenny Coope",
+      "details": "– from Redmond, OR – West Coast 2nd Runner Up"
+     },
+     {
+      "_type": "recipient",
+      "_key": "eb163727917c",
+      "name": "Melba Adamson",
+      "details": "– from Lake Oswego, OR – West Coast 3rd Runner Up"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "1534b76d325a",
+    "heading": "National Grant",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "979d472a8480",
+      "name": "Aris DeMarco",
+      "details": "– from Tucson, AZ – National Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "ca46c1b9512a",
+      "name": "Raquel Safra",
+      "details": "– from Coral Springs, FL – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "3b8a614226a9",
+      "name": "Ariel Penu",
+      "details": "– from Clearwater, FL – National Runner Up"
+     },
+     {
+      "_type": "recipient",
+      "_key": "45fbc6d3e05e",
+      "name": "Ellen Dudley",
+      "details": "– from Denver, CO – National 2nd Runner Up"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2016",
+  "_type": "recipientYear",
+  "year": 2016,
+  "title": "2016 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "63dc7ed1010d",
+    "heading": "West Coast Grant",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "e96ed478dab8",
+      "name": "Maxwell Thew",
+      "details": "– from OR – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "c0e190d8267e",
+      "name": "Kat Katterman",
+      "details": "– from OR – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "ec8ce6abb3e9",
+      "name": "Paul Nuñez",
+      "details": "– from CA – West Coast Runner Up"
+     },
+     {
+      "_type": "recipient",
+      "_key": "060ad9248994",
+      "name": "Kim Martin",
+      "details": "– from OR – West Coast Runner Up"
+     }
+    ]
+   },
+   {
+    "_type": "recipientGroup",
+    "_key": "bcbe3365e6ac",
+    "heading": "National Grant",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "115f89503138",
+      "name": "Gabe Toepel",
+      "details": "– from Denver, CO – National Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "13fe9d84310e",
+      "name": "Ashley Ledner",
+      "details": "– from Tucson, AZ – West Coast Runner Up"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2015",
+  "_type": "recipientYear",
+  "year": 2015,
+  "title": "2015 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "d1c38a09acc3",
+    "heading": "",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "9cfdf10e8fc0",
+      "name": "Shawn Mahmood",
+      "details": "– from Portland, OR – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "705f21728346",
+      "name": "D’Leene Pee",
+      "details": "– from Salem, OR – West Coast Recipient"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientYear-2014",
+  "_type": "recipientYear",
+  "year": 2014,
+  "title": "2014 Recipients",
+  "showInYearNav": true,
+  "groups": [
+   {
+    "_type": "recipientGroup",
+    "_key": "74db120f0a8e",
+    "heading": "",
+    "entries": [
+     {
+      "_type": "recipient",
+      "_key": "57aeee35c982",
+      "name": "David Hemmerich",
+      "details": "– from Eugene, OR – West Coast Recipient"
+     },
+     {
+      "_type": "recipient",
+      "_key": "6da9003b743b",
+      "name": "Jan Tamble",
+      "details": "– from Garden Grove, CA – West Coast Recipient"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "recipientsPage",
+  "_type": "recipientsPage",
+  "title": "Recipients"
+ },
+ {
+  "_id": "successStory-1",
+  "_type": "successStory",
+  "order": 1,
+  "name": "Rosemary Whitson",
+  "location": "Fountain Valley, CA",
+  "year": "2022",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/Rosemary_Then-1024x683.jpg",
+   "alt": "ROSEMARY WHITSON"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/Rosemary_Now-819x1024.jpg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "9b04d152845e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Hi, I’m Rosemary Whitson! I received the TSF Scholarship in 2022, and it changed the trajectory of my dance journey in the best way possible. Leading up to the scholarship, I had a lot of energy and love to give to WCS but lacked the financial resources to fully pursue it. I was lucky to have the opportunity to do a Classic routine, but I was also working toward a degree. I applied to TSF hoping for the chance to pursue both paths. During the year I received my funds, I put a Classic routine on the floor and finished my degree. I was also able to dive into dancing professionally, doing lots of judging and teacher training. By the end of the year, I was judging at most of the events I attended, teaching professionally, and finding new opportunities to travel and grow as a dance professional. With the help of my degree, I’ve started a business managing social media and doing graphic design for dancers and dance events. This has led to much more financial stability, allowing me to continue growing as a dancer and pursuing new opportunities. Over the last three years, I’ve spent a considerable amount of time in the UK teaching, traveling, and enjoying life. I’m planning to spend a few years in Europe and the UK, exploring a new part of the world and helping support and build the dance communities there. This new chapter of my life is a dream come true, and none of it would have been possible without Doug Silton and his incredible foundation.",
+      "marks": [],
+      "_type": "span",
+      "_key": "be83ab3ecd0d"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-2",
+  "_type": "successStory",
+  "order": 2,
+  "name": "David Carrington",
+  "location": "Washington DC",
+  "year": "2017",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/Carrington-2-893x1024.jpg",
+   "alt": "DAVID CARRINGTON"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/Carrington-1-687x1024.jpg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "e165421110ba",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "In 2017, I was honored to receive The Silton Foundation West Coast grant, which accelerated my dance journey by allowing me to attend more conventions, take more lessons, and meet more people in the world of wcs. Now I live in DC and give back to the community by teaching workshops, private lessons, judging, and mentoring dancers in the local scene. I’m so grateful for the opportunities that TSF opened up for me, and I’d encourage anyone with a passion for this dance to apply or donate.",
+      "marks": [],
+      "_type": "span",
+      "_key": "289dff07669d"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-3",
+  "_type": "successStory",
+  "order": 3,
+  "name": "David Hemmerich",
+  "location": "Beaverton, Oregon",
+  "year": "2014",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/DavidHemmerich_Before-1-e1745811889725.jpg",
+   "alt": "DAVID HEMMERICH"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/DavidHemmerich_After-650x1024.jpg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "577ef1154f32",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "TSF gave me an incredible opportunity early on—to attend a variety of events that jump-started my journey in the West Coast Swing dance scene. It was the catalyst that shifted me from being just a dance instructor to becoming a competitor. But more than that, it sparked something deeper. TSF allowed me to fall even more in love with this dance. It helped me connect with people, with the community, and with the drive to grow—not just in skill, but in heart. Looking back, many of the memories I cherish today wouldn’t have been possible without that initial opportunity. Today, I teach locally in the Portland, Oregon area, and I also travel across the U.S. and overseas, sharing the art of West Coast Swing. I’ve been fortunate to teach at events like Sea to Sky and many others when time allows. I hope this message inspires someone out there to chase their dreams in this dance. You never know—you might end up competing against me someday!",
+      "marks": [],
+      "_type": "span",
+      "_key": "01161aaa0b6d"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-4",
+  "_type": "successStory",
+  "order": 4,
+  "name": "Jennifer Manzo",
+  "location": "Phoenix, Arizona",
+  "year": "2024",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/JenniferManzo_Then-1024x683.jpeg",
+   "alt": "JENNIFER MANZO"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/JenniferManzo_Now-1024x560.jpeg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "539fd53b59e3",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "My love of dance started as a child watching Ginger Rodgers and Fred Astaire. In college, I learned East Coast swing, and eventually Country Swing dancing once settling in Phoenix, AZ. One of my county swing leaders put me through a WCS move, I became intrigued and found a new community of people who believed in me and my potential. Having social anxiety, I live by the moto “do it afraid” when it comes to all areas of life but most especially competitive dancing. The TSF has completely changed my dancing life. The scholarship has allowed me to work consistently work with both local All-Star and Champions from around the world. My anxiety is still present when competing but the tool and training I received thanks to TSF have built my confidence to a level stronger than the anxiety. I now confidently step onto the floor knowing I have the tools I need to succeed as a dancer. I am beyond thankful for TSF and their support in my journey as a dancer. I would not be the confident person I am on the floor without them.",
+      "marks": [],
+      "_type": "span",
+      "_key": "ac1dd209cbcc"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-5",
+  "_type": "successStory",
+  "order": 5,
+  "name": "Annalie Bamberg",
+  "location": "Portland, Oregon",
+  "year": "2024",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/AnnalieBamberg_Then-e1745812245436-1013x1024.jpeg",
+   "alt": "ANNALIE BAMBERG"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/AnnalieBamberg_Now.jpeg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "555d6702c950",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "“The Boost I Needed.” When I first applied for TSF, I knew that I wanted to dance professionally and I knew that I had a passion for wcs in particular. I started dancing in high school, gaining experience as a performer and choreographer on a youth ballroom dance team and building an understanding of basic steps in over a dozen social dance styles. More importantly, I was nurturing a lifelong love for all dance. In addition to my dance training, I was a full time massage therapy student paying my own way through school while working a part time job. I was actively working toward a vision, but didn’t feel confident that it would ever play out. I thought I lacked the resources to actualize it. When I heard that I had been selected as a TSF awardee, it was like being told “yes, it will happen”. The lessons I’ve been able to receive have helped me to increase my skills and confidence. These opportunities helped me gain clarity on what I wanted to do in the dance world. I felt a push and my momentum began to build. I’m now working toward bringing more choreography opportunities to my local scene, while continuing to build my understanding of swing and refine my own dancing. I enjoy allowing my lens as a bodyworker to color my dancing. While I’m still in the early stages of my vision, I know that someday I will look at what I’ve done and be able to appreciate that TSF gave me the momentum I needed.",
+      "marks": [],
+      "_type": "span",
+      "_key": "335f5352088d"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-6",
+  "_type": "successStory",
+  "order": 6,
+  "name": "Sheri Loraine",
+  "location": "Mesa, Arizona",
+  "year": "2024",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/SheriLoraine-1024x683.jpg",
+   "alt": "SHERI LORAINE"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/SheriLoraine_2-683x1024.jpeg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "f340f1b1f65b",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "I began dancing as a young girl, always joking that I could dance before I could walk. My childhood was filled with training in various studio styles, and in early college, I even taught ballroom dance. However, during my marriage, I lost touch with dancing. It wasn’t until after my marriage ended that I rediscovered my passion for dance at the time through line dancing, and eventually, West Coast Swing. I fell in love with West Coast Swing because of its vibrant community, the playful nature of the dance, and the diverse music it embraces. The Silton Foundation has been instrumental in my journey. Thanks to their support, I was able to attend two West Coast Swing conventions this year that I otherwise wouldn’t have been able to attend. At the Monterey Convention, I earned my first West Coast Swing points in the registry, which was really exciting for me. As someone who has felt deeply discouraged at times while finding my way back to dance after so many years away, being selected as a recipient alongside such remarkably talented dancers was incredibly humbling. I am profoundly grateful for the lessons I’ve received through the foundation. To be included in something so meaningful — at this stage in life as a single mama with young kids — has been nothing short of encouraging. It reminded me that even after stepping away, there’s still space for me in the dance world I love so much. What a wonderful blessing to have found West Coast Swing. Thank you from the bottom of my heart to the Silton Foundation and all the generous donors.",
+      "marks": [],
+      "_type": "span",
+      "_key": "e4a6222cdb5b"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-7",
+  "_type": "successStory",
+  "order": 7,
+  "name": "Ellen Dudley",
+  "location": "Denver, Colorado",
+  "year": "2017",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/EllenDudley_Before-scaled-e1745812672270-984x1024.jpg",
+   "alt": "ELLEN DUDLEY"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/EllenDudley_After-1024x684.jpg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "cb70ab375662",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "When I found WCS, I was in graduate school that included an unpaid internship. The Silton Foundation made it possible to keep momentum on my dance journey during a financially challenging time. I was able to take private lessons and attend events that I wouldn’t have been able to attend otherwise. Now, nearly a decade later, WCS is deepy ingrained in my life. I teach and assist in event organization in my local community. I have friends throughout the country. And I continue to express myself through this art form. Thanks TSF.",
+      "marks": [],
+      "_type": "span",
+      "_key": "9188905e74c2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-8",
+  "_type": "successStory",
+  "order": 8,
+  "name": "Steve Michael",
+  "location": "Portland, Oregon",
+  "year": "2019",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/SteveMichael_Before-e1745812840914-916x1024.jpg",
+   "alt": "STEVE MICHAEL"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/SteveMichael_After-767x1024.jpg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "0266e33d3f54",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Back in 2019, I was honored to be chosen as a recipient of support from the Silton Foundation—a nonprofit dedicated to uplifting dancers. I remain deeply grateful, even all these years later. The impact they’ve had on my life has been profound, not only in what they gave me at the time but in the continued care and encouragement they’ve shown ever since. Thanks to the foundation, I was able to get proper dance shoes, attend several events I otherwise wouldn’t have been able to, and take private lessons with Doug Silton himself to deepen my understanding and skill. It wasn’t just financial support—it was a real sense of belonging. The Silton Foundation truly feels like a family, and they helped me grow not only as a dancer but as a person. Unfortunately, over the past four years, my health has declined significantly due to long COVID, and I’ve become disabled. Doctors aren’t sure if I’ll ever be able to dance again. But even through this, Doug Silton has continued to reach out with encouragement and hope, helping me hold on during the hardest times. Their support—especially emotional—has helped me survive, especially mentally, through these incredibly challenging years. If you’re a dancer and have the opportunity to apply to the Silton Foundation, do it. It’s more than a foundation—it’s a lifeline, a community, and a source of lasting inspiration.”",
+      "marks": [],
+      "_type": "span",
+      "_key": "38db3aed920c"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-9",
+  "_type": "successStory",
+  "order": 9,
+  "name": "Deanna Joy",
+  "location": "Spokane, WA",
+  "year": "2022",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/DeannaJoy_Then-e1745812998502.jpg",
+   "alt": "DEANNA JOY"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/DeannaJoy_Now-887x1024.jpg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "3cec07e9ba5f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Then: Newly disabled, in a lot of pain, unable to work to support myself. Loving dance but unable to do it often due to financial and physical limitations. Dreaming of doing a lot more of it. Now: My life is arranged around dance! Last year I officially launched my business, Joy in Motion, opened my own studio, and began teaching music and dance as my full time living. Not yet financially stable, especially with the upfront costs of doing business, but I aim to have things balanced by the end of this year. I’m on my way to full recovery with my health issues, having gone through much of the difficult work of finding medications and modalities that are effective for me. I have been working hard on my dance, and growing as a person, a teacher and a dancer every day. TSF enabled me to begin training in earnest, and from that experience I worked out ways to make traveling for training and events more feasible. That in turn helped me start my business. In a lot of ways, it was the beginning of this chapter of my life, and I am so grateful.",
+      "marks": [],
+      "_type": "span",
+      "_key": "621bf66ddb7c"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStory-10",
+  "_type": "successStory",
+  "order": 10,
+  "name": "Maxwell Thew",
+  "location": "Boston, MA",
+  "year": "2016",
+  "thenImage": {
+   "_type": "image",
+   "_localPath": "/seed/MaxwellThew_Then-1024x1024.jpeg",
+   "alt": "MAXWELL THEW"
+  },
+  "nowImage": {
+   "_type": "image",
+   "_localPath": "/seed/MaxwellThew_Now-1024x683.jpeg"
+  },
+  "story": [
+   {
+    "_type": "block",
+    "_key": "077e29b11be8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "text": "Thanks to the Silton Foundation, I was able to really hone my craft in WCS. When I moved from Oregon to Boston, I was able to share that knowledge with the community I moved to, helping countless dancers look and feel better about their dancing. At this point I’m DJing or Teaching 3-4 times a week!",
+      "marks": [],
+      "_type": "span",
+      "_key": "6c9882bbac1c"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "successStoriesPage",
+  "_type": "successStoriesPage",
+  "title": "Success Stories"
+ }
+]
